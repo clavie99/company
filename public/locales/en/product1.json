@@ -1,0 +1,32 @@
+{
+  "pageTitle": "Intelligent Data Analytics Platform",
+  "pageDescription": "Powerful data analytics tools to help businesses make smarter decisions",
+  "introSection": {
+    "subtitle": "Product Introduction",
+    "title": "Data-Driven Intelligent Decision System",
+    "description1": "Our intelligent data analytics platform uses advanced machine learning algorithms and big data technologies to quickly process and analyze massive amounts of data, providing businesses with accurate insights and predictions.",
+    "description2": "Whether it's sales forecasting, customer behavior analysis, or operational optimization, our platform provides professional solutions.",
+    "imageAlt": "Product Overview"
+  },
+  "featuresSection": {
+    "subtitle": "Core Features",
+    "title": "Powerful Features",
+    "description": "Comprehensive feature modules to meet various enterprise data analysis needs"
+  },
+  "benefitsSection": {
+    "subtitle": "Product Advantages",
+    "title": "Why Choose Us",
+    "benefit1": {
+      "title": "Easy to Use",
+      "description": "Intuitive interface design, no professional skills required for quick onboarding"
+    },
+    "benefit2": {
+      "title": "High Performance",
+      "description": "Distributed architecture supports real-time processing and analysis of massive data"
+    },
+    "benefit3": {
+      "title": "Secure and Reliable",
+      "description": "Enterprise-level security with encrypted data transmission and storage"
+    }
+  }
+}

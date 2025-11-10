@@ -1,0 +1,32 @@
+{
+  "pageTitle": "智能数据分析平台",
+  "pageDescription": "强大的数据分析工具，助力企业做出更明智的决策",
+  "introSection": {
+    "subtitle": "产品介绍",
+    "title": "数据驱动的智能决策系统",
+    "description1": "我们的智能数据分析平台采用先进的机器学习算法和大数据技术，能够快速处理和分析海量数据，为企业提供准确的洞察和预测。",
+    "description2": "无论是销售预测、客户行为分析还是运营优化，我们的平台都能提供专业的解决方案。",
+    "imageAlt": "产品概览图"
+  },
+  "featuresSection": {
+    "subtitle": "核心功能",
+    "title": "强大的功能特性",
+    "description": "全方位的功能模块，满足企业各类数据分析需求"
+  },
+  "benefitsSection": {
+    "subtitle": "产品优势",
+    "title": "为什么选择我们",
+    "benefit1": {
+      "title": "易于使用",
+      "description": "直观的界面设计，无需专业技能即可快速上手"
+    },
+    "benefit2": {
+      "title": "高性能处理",
+      "description": "分布式架构支持海量数据实时处理和分析"
+    },
+    "benefit3": {
+      "title": "安全可靠",
+      "description": "企业级安全保障，数据加密传输和存储"
+    }
+  }
+}
