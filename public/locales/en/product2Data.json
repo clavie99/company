@@ -1,0 +1,40 @@
+{
+  "features": [
+    {
+      "id": 1,
+      "title": "Project Management",
+      "description": "Complete project tracking and task assignment system keeps team work organized",
+      "icon": "📋"
+    },
+    {
+      "id": 2,
+      "title": "Document Collaboration",
+      "description": "Real-time multi-user document editing with automatic version control",
+      "icon": "📝"
+    },
+    {
+      "id": 3,
+      "title": "Instant Messaging",
+      "description": "Built-in chat and video conferencing features to stay connected anytime",
+      "icon": "💬"
+    },
+    {
+      "id": 4,
+      "title": "Cloud Storage",
+      "description": "Secure cloud file storage with support for large file sharing and management",
+      "icon": "☁️"
+    },
+    {
+      "id": 5,
+      "title": "Schedule Management",
+      "description": "Shared calendar and meeting scheduling to plan team time effectively",
+      "icon": "📅"
+    },
+    {
+      "id": 6,
+      "title": "Access Control",
+      "description": "Flexible permission settings to protect enterprise information security",
+      "icon": "🔒"
+    }
+  ]
+}

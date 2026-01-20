@@ -1,0 +1,32 @@
+{
+  "pageTitle": "Cloud Collaboration Office System",
+  "pageDescription": "Build efficient team collaboration and boost enterprise productivity",
+  "introSection": {
+    "subtitle": "Product Introduction",
+    "title": "Efficient Collaboration Anytime, Anywhere",
+    "description1": "The cloud collaboration office system integrates project management, document collaboration, instant messaging and other functions, providing teams with a one-stop office solution.",
+    "description2": "Supports multi-device synchronization, allowing team members to maintain efficient communication and collaboration wherever they are.",
+    "imageAlt": "Product Overview"
+  },
+  "featuresSection": {
+    "subtitle": "Core Features",
+    "title": "Comprehensive Collaboration Tools",
+    "description": "Provides complete feature modules to meet various team collaboration needs"
+  },
+  "benefitsSection": {
+    "subtitle": "Product Advantages",
+    "title": "Why Choose Us",
+    "benefit1": {
+      "title": "Seamless Integration",
+      "description": "Seamlessly integrates with commonly used office software for quick deployment"
+    },
+    "benefit2": {
+      "title": "Real-time Sync",
+      "description": "Multi-device real-time synchronization ensures team information consistency"
+    },
+    "benefit3": {
+      "title": "Flexible Customization",
+      "description": "Flexibly configure feature modules and permissions according to enterprise needs"
+    }
+  }
+}

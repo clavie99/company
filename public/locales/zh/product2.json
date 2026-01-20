@@ -1,0 +1,32 @@
+{
+  "pageTitle": "云端协作办公系统",
+  "pageDescription": "打造高效团队协作，提升企业生产力",
+  "introSection": {
+    "subtitle": "产品介绍",
+    "title": "随时随地高效协作",
+    "description1": "云端协作办公系统集成了项目管理、文档协作、即时通讯等多种功能，为团队提供一站式的办公解决方案。",
+    "description2": "支持多设备同步，让团队成员无论身在何处都能保持高效沟通和协作。",
+    "imageAlt": "产品概览图"
+  },
+  "featuresSection": {
+    "subtitle": "核心功能",
+    "title": "全面的协作工具",
+    "description": "提供完整的功能模块，满足团队协作的各种需求"
+  },
+  "benefitsSection": {
+    "subtitle": "产品优势",
+    "title": "为什么选择我们",
+    "benefit1": {
+      "title": "无缝集成",
+      "description": "与常用办公软件无缝对接，快速部署使用"
+    },
+    "benefit2": {
+      "title": "实时同步",
+      "description": "多设备实时同步，确保团队信息一致性"
+    },
+    "benefit3": {
+      "title": "灵活定制",
+      "description": "根据企业需求灵活配置功能模块和权限"
+    }
+  }
+}
