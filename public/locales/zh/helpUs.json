@@ -1,0 +1,25 @@
+{
+  "pageTitle": "帮助我们",
+  "pageDescription": "您的支持和参与对我们至关重要。了解如何帮助我们成长和改进。",
+  "feedback": {
+    "title": "提供反馈",
+    "description": "您的意见和建议帮助我们改进产品和服务。请与我们分享您的想法。"
+  },
+  "spread": {
+    "title": "传播信息",
+    "description": "帮助我们扩大影响力。在社交媒体上分享我们的内容,推荐给您的朋友和同事。"
+  },
+  "contribute": {
+    "title": "贡献内容",
+    "description": "如果您有技术专长,欢迎为我们的项目贡献代码、文档或其他资源。"
+  },
+  "partnership": {
+    "title": "合作机会",
+    "description": "探索与我们合作的可能性。我们欢迎各种形式的合作关系。"
+  },
+  "contact": {
+    "title": "联系我们",
+    "description": "如果您有任何问题或想要参与我们的项目,请随时与我们联系。",
+    "button": "联系我们"
+  }
+}

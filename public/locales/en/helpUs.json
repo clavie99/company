@@ -1,0 +1,25 @@
+{
+  "pageTitle": "Help Us",
+  "pageDescription": "Your support and participation are crucial to us. Learn how you can help us grow and improve.",
+  "feedback": {
+    "title": "Provide Feedback",
+    "description": "Your opinions and suggestions help us improve our products and services. Please share your thoughts with us."
+  },
+  "spread": {
+    "title": "Spread the Word",
+    "description": "Help us expand our reach. Share our content on social media and recommend us to your friends and colleagues."
+  },
+  "contribute": {
+    "title": "Contribute Content",
+    "description": "If you have technical expertise, we welcome contributions of code, documentation, or other resources to our projects."
+  },
+  "partnership": {
+    "title": "Partnership Opportunities",
+    "description": "Explore possibilities of working with us. We welcome all forms of partnerships."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "If you have any questions or would like to get involved with our projects, please feel free to contact us.",
+    "button": "Contact Us"
+  }
+}

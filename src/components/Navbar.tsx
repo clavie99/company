@@ -29,6 +29,7 @@ const Navbar: React.FC<NavbarProps> = ({ isNewsEnabled }) => {
       { name: t('product1'), href: '/product-1' },
       { name: t('product2'), href: '/product-2' },
       { name: t('about'), href: '/about' },
+      { name: t('helpUs'), href: '/help-us' },
       { name: t('contact'), href: '/contact' },
   ];
 
